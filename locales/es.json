@@ -1,0 +1,525 @@
+{
+    "common": {
+        "title": "Red Rural y Urbana Para la Prevención del Cáncer",
+        "subtitle": "Tomando pasos juntos para un futuro más saludable.",
+        "welcome": "Bienvenido",
+        "welcome_message": "Su guía para la prevención del cáncer colorrectal y la preparación para exámenes.",
+        "search_placeholder": "Buscar medicamentos...",
+        "learn_more": "Más Información",
+        "get_started": "Comenzar",
+        "back": "Atrás",
+        "next": "Siguiente",
+        "close": "Cerrar",
+        "no_results": "No se encontraron resultados",
+        "journey_title": "Comience Su Viaje de Prevención",
+        "journey_message": "Explore herramientas, consejos y recursos diseñados para ayudarle a mantenerse saludable y preparado."
+    },
+    "tabs": {
+        "home": "Inicio",
+        "prevention": "Prevención",
+        "healthy": "Salud",
+        "screening": "Exámenes",
+        "resources": "Recursos"
+    },
+    "home": {
+        "prevention_card": "¿Qué es la Prevención?",
+        "prevention_desc": "Conozca los factores de riesgo y protección",
+        "screening_card": "Preparación para Exámenes",
+        "screening_desc": "Guía de preparación para colonoscopia",
+        "healthy_card": "Vida Saludable",
+        "healthy_desc": "Consejos de dieta y método del plato",
+        "resources_card": "Recursos",
+        "resources_desc": "Preguntas frecuentes, listas y contactos"
+    },
+    "prevention": {
+        "title": "Prevención y Factores de Riesgo",
+        "risk_tab": "Factores de Riesgo",
+        "protective_tab": "Factores Protectores",
+        "modifiable": "Factores de Riesgo Modificables",
+        "non_modifiable": "Factores de Riesgo No Modificables",
+        "established": "Factores Protectores Establecidos",
+        "risk_factors": {
+            "alcohol": {
+                "title": "Consumo de Alcohol",
+                "description": "El consumo excesivo de alcohol aumenta el riesgo de cáncer colorrectal. El consumo moderado a intenso (3+ bebidas/día) está relacionado con un mayor riesgo."
+            },
+            "smoking": {
+                "title": "Fumar Cigarrillos",
+                "description": "Fumar cigarrillos a largo plazo está relacionado con un mayor riesgo de cáncer colorrectal. Dejar de fumar reduce su riesgo con el tiempo."
+            },
+            "obesity": {
+                "title": "Obesidad e Inactividad",
+                "description": "Tener sobrepeso u obesidad aumenta el riesgo de desarrollar y morir de cáncer colorrectal, especialmente en hombres."
+            },
+            "age": {
+                "title": "Edad (45+)",
+                "description": "El riesgo aumenta significativamente después de los 45 años. La mayoría de los cánceres colorrectales se diagnostican en personas mayores de 50 años."
+            },
+            "race": {
+                "title": "Raza y Etnicidad",
+                "description": "Los afroamericanos tienen las tasas más altas de incidencia y mortalidad por cáncer colorrectal. Existen disparidades entre grupos raciales."
+            },
+            "history": {
+                "title": "Historia Personal y Familiar",
+                "description": "Tener un historial personal o familiar de cáncer colorrectal o pólipos aumenta su riesgo. Las condiciones genéticas como el síndrome de Lynch también elevan el riesgo."
+            }
+        },
+        "protective_factors": {
+            "screening": {
+                "title": "Exámenes Regulares",
+                "description": "Realizarse exámenes regulares a partir de los 45 años puede detectar el cáncer temprano o incluso prevenirlo al eliminar pólipos antes de que se vuelvan cancerosos."
+            },
+            "activity": {
+                "title": "Actividad Física",
+                "description": "La actividad física regular (al menos 30 minutos al día) reduce el riesgo de cáncer colorrectal. Tanto el ejercicio moderado como el vigoroso son beneficiosos."
+            },
+            "diet": {
+                "title": "Dieta Saludable",
+                "description": "Una dieta rica en frutas, verduras y granos integrales, baja en carnes rojas y procesadas, puede ayudar a reducir el riesgo de cáncer colorrectal."
+            }
+        }
+    },
+    "medications": {
+        "title": "Medicamentos a Suspender",
+        "subtitle": "Revise los medicamentos que pueden necesitar suspenderse antes de su colonoscopia.",
+        "evidence_title": "Alerta de Evidencia",
+        "evidence_description": "Siempre verifique con su médico antes de suspender cualquier medicamento. Estas son pautas generales basadas en la evidencia médica actual.",
+        "hold_label": "Suspender:",
+        "sections": [
+            {
+                "title": "Antiplaquetarios (Anticoagulantes)",
+                "category": "blood_thinner",
+                "data": [
+                    {
+                        "name": "Aspirina (81mg)",
+                        "instruction": "No es necesario suspender"
+                    },
+                    {
+                        "name": "Clopidogrel (Plavix)",
+                        "instruction": "Suspender 7 días antes"
+                    },
+                    {
+                        "name": "Ticagrelor (Brilinta)",
+                        "instruction": "Suspender 5 días antes"
+                    },
+                    {
+                        "name": "Prasugrel (Effient)",
+                        "instruction": "Suspender 7 días antes"
+                    }
+                ]
+            },
+            {
+                "title": "Anticoagulantes",
+                "category": "blood_thinner",
+                "data": [
+                    {
+                        "name": "Warfarina (Coumadin)",
+                        "instruction": "Suspender 5 días antes"
+                    },
+                    {
+                        "name": "Apixabán (Eliquis)",
+                        "instruction": "Suspender 2 días antes"
+                    },
+                    {
+                        "name": "Rivaroxabán (Xarelto)",
+                        "instruction": "Suspender 2 días antes"
+                    },
+                    {
+                        "name": "Dabigatrán (Pradaxa)",
+                        "instruction": "Suspender 2 días antes"
+                    },
+                    {
+                        "name": "Edoxabán (Savaysa)",
+                        "instruction": "Suspender 2 días antes"
+                    }
+                ]
+            },
+            {
+                "title": "Medicamentos GLP-1 para Pérdida de Peso",
+                "category": "weight_loss",
+                "data": [
+                    {
+                        "name": "Semaglutida (Ozempic)",
+                        "instruction": "Suspender 7 días antes"
+                    },
+                    {
+                        "name": "Semaglutida (Wegovy)",
+                        "instruction": "Suspender 7 días antes"
+                    },
+                    {
+                        "name": "Tirzepatida (Mounjaro)",
+                        "instruction": "Suspender 7 días antes"
+                    },
+                    {
+                        "name": "Tirzepatida (Zepbound)",
+                        "instruction": "Suspender 7 días antes"
+                    },
+                    {
+                        "name": "Liraglutida (Saxenda)",
+                        "instruction": "Suspender 7 días antes"
+                    },
+                    {
+                        "name": "Dulaglutida (Trulicity)",
+                        "instruction": "Suspender 7 días antes"
+                    }
+                ]
+            },
+            {
+                "title": "Inhibidores SGLT-2 (Diabetes)",
+                "category": "diabetes",
+                "data": [
+                    {
+                        "name": "Empagliflozina (Jardiance)",
+                        "instruction": "Suspender 3 días antes"
+                    },
+                    {
+                        "name": "Dapagliflozina (Farxiga)",
+                        "instruction": "Suspender 3 días antes"
+                    }
+                ]
+            },
+            {
+                "title": "Suplementos",
+                "category": "supplement",
+                "data": [
+                    {
+                        "name": "Suplementos de Hierro",
+                        "instruction": "Suspender 7 días antes"
+                    },
+                    {
+                        "name": "Aceite de Pescado / Omega-3",
+                        "instruction": "Suspender 7 días antes"
+                    }
+                ]
+            }
+        ]
+    },
+    "diet": {
+        "prep_title": "Preparación Dietética",
+        "healthy_title": "Alimentación Saludable",
+        "low_residue_title": "Dieta Baja en Residuos",
+        "low_residue_desc": "Comenzando 3 días antes de su procedimiento, siga una dieta baja en residuos. Evite alimentos altos en fibra, semillas, nueces y vegetales crudos.",
+        "allowed_title": "Líquidos Claros (Permitidos)",
+        "allowed_items": [
+            "Agua",
+            "Caldo claro (pollo, res, vegetales)",
+            "Jugo de manzana (sin pulpa)",
+            "Jugo de uva blanca",
+            "Ginger ale / Sprite",
+            "Gelatina sin color (sin rojo ni morado)",
+            "Paletas de hielo (sin rojo ni morado)",
+            "Café negro o té (sin crema)",
+            "Bebidas deportivas (sin rojo ni morado)"
+        ],
+        "restricted_title": "Alimentos Restringidos",
+        "restricted_items": [
+            "Alimentos sólidos de cualquier tipo",
+            "Leche y productos lácteos",
+            "Bebidas de color rojo o morado",
+            "Alcohol",
+            "Batidos o licuados"
+        ],
+        "info_title": "Recordatorio Importante",
+        "info_description": "Evite cualquier cosa de color ROJO o MORADO — esto incluye bebidas, gelatina y paletas de hielo. Estos pueden confundirse con sangre durante su procedimiento.",
+        "healthy_plate_title": "El Método del Plato Saludable",
+        "healthy_plate_desc": "Llene la mitad de su plato con verduras, un cuarto con granos integrales y un cuarto con proteína magra.",
+        "sarah_title": "La Historia de Sara",
+        "sarah_description": "Después de aprender sobre el método del plato, Sara comenzó a hacer pequeños cambios en sus comidas. En pocos meses, se sintió más energizada y su médico notó mejoras en sus indicadores de salud.",
+        "why_plate_title": "¿Por Qué el Método del Plato?",
+        "why_plate_desc": "El método del plato es una forma simple y visual de crear comidas equilibradas sin contar calorías. Ayuda a asegurar que obtenga las proporciones correctas de nutrientes para la prevención del cáncer."
+    },
+    "bowel_prep": {
+        "title": "Preparación Intestinal",
+        "subtitle": "Seleccione su solución de preparación recetada a continuación para instrucciones específicas.",
+        "select_prep": "Seleccione Su Preparación",
+        "types": {
+            "golytely": {
+                "name": "GoLYTELY",
+                "description": "Solución de electrolitos de polietilenglicol. Mezcle el polvo con agua según las instrucciones.",
+                "steps": [
+                    "A las 6:00 PM la noche anterior: comience a tomar la solución GoLYTELY",
+                    "Tome un vaso de 8 oz cada 10 minutos hasta consumir la mitad del envase",
+                    "Refrigere la solución restante",
+                    "A las 4:00 AM la mañana del procedimiento: tome la solución restante",
+                    "Continue bebiendo hasta que la solución se termine o sus evacuaciones sean claras"
+                ]
+            },
+            "sutab": {
+                "name": "SuTab",
+                "description": "Preparación en tabletas. Tome con agua según las instrucciones.",
+                "steps": [
+                    "La noche anterior (a las 6 PM): Tome 12 tabletas con 16 oz de agua",
+                    "Durante la siguiente hora, tome 32 oz de agua",
+                    "La mañana del procedimiento (4 horas antes): Tome 12 tabletas más con 16 oz de agua",
+                    "Durante la siguiente hora, tome 16 oz de agua"
+                ]
+            },
+            "suprep": {
+                "name": "SUPREP",
+                "description": "Kit de preparación intestinal en suspensión líquida. Tome en dos dosis.",
+                "steps": [
+                    "La noche anterior (6 PM): Vierta una botella en el recipiente de mezcla, llene hasta 16 oz con agua",
+                    "Tome toda la solución, luego tome dos vasos más de 16 oz de agua durante la siguiente hora",
+                    "La mañana del procedimiento (4 horas antes): Repita con la segunda botella",
+                    "Tome toda la solución, luego tome dos vasos más de 16 oz de agua durante la siguiente hora"
+                ]
+            },
+            "clenpiq": {
+                "name": "Clenpiq",
+                "description": "Solución de picosulfato de sodio lista para tomar.",
+                "steps": [
+                    "La noche anterior (6 PM): Tome una botella de Clenpiq",
+                    "Luego tome cinco vasos de 8 oz de líquido claro durante las siguientes 5 horas",
+                    "La mañana del procedimiento (4 horas antes): Tome la segunda botella de Clenpiq",
+                    "Luego tome tres vasos de 8 oz de líquido claro durante las siguientes 2 horas"
+                ]
+            },
+            "plenvu": {
+                "name": "PLENVU",
+                "description": "Preparación intestinal de bajo volumen a base de PEG en dos dosis.",
+                "steps": [
+                    "La noche anterior (6 PM): Disuelva la Dosis 1 en 16 oz de agua, tome dentro de 30 minutos",
+                    "Luego tome 16 oz de líquido claro dentro de los siguientes 30 minutos",
+                    "La mañana del procedimiento (4 horas antes): Disuelva la Dosis 2 en 16 oz de agua, tome dentro de 30 minutos",
+                    "Luego tome 16 oz de líquido claro dentro de los siguientes 30 minutos"
+                ]
+            }
+        }
+    },
+    "fit_test": {
+        "title": "Instrucciones de la Prueba FIT",
+        "subtitle": "Prueba Inmunoquímica Fecal — una prueba de detección simple en casa.",
+        "steps": [
+            {
+                "step": 1,
+                "title": "Recoja el Kit",
+                "description": "Recoja su kit de prueba FIT de su proveedor de salud o clínica."
+            },
+            {
+                "step": 2,
+                "title": "Lea las Instrucciones",
+                "description": "Lea cuidadosamente todas las instrucciones incluidas en el kit antes de comenzar."
+            },
+            {
+                "step": 3,
+                "title": "Prepárese para la Recolección",
+                "description": "Coloque el papel o dispositivo de recolección en el inodoro según las instrucciones."
+            },
+            {
+                "step": 4,
+                "title": "Recolecte la Muestra",
+                "description": "Use el cepillo o sonda proporcionada para recolectar una pequeña muestra de heces."
+            },
+            {
+                "step": 5,
+                "title": "Aplique en la Tarjeta",
+                "description": "Aplique la muestra en la tarjeta de prueba en el área designada."
+            },
+            {
+                "step": 6,
+                "title": "Selle y Etiquete",
+                "description": "Cierre la tarjeta de prueba y escriba su nombre, fecha de nacimiento y fecha de recolección."
+            },
+            {
+                "step": 7,
+                "title": "Almacene Correctamente",
+                "description": "Coloque la tarjeta de prueba completada en el sobre proporcionado. No refrigere."
+            },
+            {
+                "step": 8,
+                "title": "Devuelva Rápidamente",
+                "description": "Devuelva la prueba a su clínica o envíela por correo dentro de las 24 horas de la recolección."
+            }
+        ]
+    },
+    "after_test": {
+        "title": "Después de Su Procedimiento",
+        "subtitle": "Qué esperar después de su colonoscopia.",
+        "recovery_title": "Consejos de Recuperación",
+        "recovery_items": [
+            "Descanse por el resto del día",
+            "Tenga a alguien que lo lleve a casa — no maneje durante 24 horas",
+            "Puede sentirse hinchado o con gases — esto es normal",
+            "Comience con alimentos ligeros y fáciles de digerir",
+            "Tome muchos líquidos para mantenerse hidratado",
+            "Reanude su dieta normal al día siguiente a menos que se le indique lo contrario",
+            "Evite el alcohol durante 24 horas"
+        ],
+        "warning_title": "Señales de Alerta — Llame a Su Médico Si:",
+        "warning_items": [
+            "Dolor abdominal severo que no mejora",
+            "Sangrado rectal abundante o coágulos grandes",
+            "Fiebre superior a 100.4°F (38°C)",
+            "Náuseas o vómitos persistentes",
+            "Mareos o desmayos",
+            "Signos de infección en cualquier sitio de biopsia"
+        ],
+        "normal_title": "Lo Que Es Normal",
+        "normal_items": [
+            "Hinchazón leve y gases por unas horas",
+            "Pequeña cantidad de sangre con la primera evacuación",
+            "Sentirse somnoliento por la sedación",
+            "Calambres leves"
+        ]
+    },
+    "resources": {
+        "title": "Recursos y Apoyo",
+        "faq_title": "Preguntas Frecuentes",
+        "checklist_title": "Lista de Preparación",
+        "contact_title": "Información de Contacto",
+        "faqs": [
+            {
+                "question": "¿Qué es una colonoscopia?",
+                "answer": "Una colonoscopia es un procedimiento que permite al médico examinar el interior de su colon (intestino grueso) usando un tubo largo y flexible con una cámara. Puede detectar pólipos, cáncer y otras condiciones."
+            },
+            {
+                "question": "¿Cuánto tiempo dura una colonoscopia?",
+                "answer": "El procedimiento en sí generalmente dura de 30 a 60 minutos. Sin embargo, planifique aproximadamente 2 a 3 horas en total, incluyendo la preparación y la recuperación de la sedación."
+            },
+            {
+                "question": "¿Es doloroso el procedimiento?",
+                "answer": "La mayoría de los pacientes reciben sedación y sienten poco o ningún dolor durante el procedimiento. Puede sentir algunos calambres leves o hinchazón después."
+            },
+            {
+                "question": "¿Cuándo debo comenzar los exámenes?",
+                "answer": "La Sociedad Americana del Cáncer recomienda exámenes regulares a partir de los 45 años para personas con riesgo promedio. Si tiene factores de riesgo, su médico puede recomendar comenzar antes."
+            },
+            {
+                "question": "¿Con qué frecuencia debo hacerme exámenes?",
+                "answer": "Si su colonoscopia es normal, generalmente necesita una cada 10 años. Si se encuentran pólipos, su médico puede recomendar exámenes más pronto (3-5 años)."
+            },
+            {
+                "question": "¿Qué es una prueba FIT?",
+                "answer": "Una prueba FIT (Prueba Inmunoquímica Fecal) es una prueba de detección simple que se hace en casa y que busca sangre oculta en las heces. Debe hacerse anualmente si no se está haciendo una colonoscopia."
+            }
+        ],
+        "checklist": {
+            "seven_days": {
+                "title": "7 Días Antes",
+                "items": [
+                    "Envíe por fax la autorización cardíaca a su médico",
+                    "Organice transporte a casa desde el procedimiento",
+                    "Recoja su solución de preparación y Dulcolax de la farmacia"
+                ]
+            },
+            "three_days": {
+                "title": "3 Días Antes",
+                "items": [
+                    "Comience su dieta baja en residuos",
+                    "Suspenda los medicamentos inhibidores SGLT-2 (si aplica)"
+                ]
+            },
+            "one_day": {
+                "title": "1 Día Antes",
+                "items": [
+                    "Cambie a dieta de líquidos claros solamente",
+                    "Tome Dulcolax a las 2:00 PM",
+                    "Comience la preparación intestinal a las 6:00 PM"
+                ]
+            },
+            "procedure_day": {
+                "title": "Día del Procedimiento",
+                "items": [
+                    "Termine la preparación restante (4 horas antes del procedimiento)",
+                    "Deje de tomar todos los líquidos 4 horas antes del procedimiento",
+                    "Llegue 90 minutos antes de su hora programada"
+                ]
+            }
+        },
+        "contact": {
+            "name": "Red Rural y Urbana Para la Prevención del Cáncer",
+            "phone": "(555) 123-4567",
+            "email": "info@cancerprevention.org",
+            "website": "www.cancerprevention.org",
+            "address": "123 Health Center Drive, Suite 100"
+        }
+    },
+    "plate_game": {
+        "title": "Construya un Plato Saludable",
+        "instructions": "¡Arrastre cada alimento a la sección correcta del plato!",
+        "vegetables": "Verduras",
+        "fruits": "Frutas",
+        "grains": "Granos",
+        "protein": "Proteína",
+        "dairy": "Lácteos",
+        "broccoli": "Brócoli",
+        "carrots": "Zanahorias",
+        "spinach": "Espinaca",
+        "corn": "Maíz",
+        "tomato": "Tomate",
+        "pepper": "Pimiento",
+        "apple": "Manzana",
+        "banana": "Plátano",
+        "grapes": "Uvas",
+        "orange": "Naranja",
+        "strawberry": "Fresa",
+        "blueberry": "Arándano",
+        "rice": "Arroz",
+        "bread": "Pan",
+        "pasta": "Pasta",
+        "oatmeal": "Avena",
+        "tortilla": "Tortilla",
+        "chicken": "Pollo",
+        "fish": "Pescado",
+        "tofu": "Tofu",
+        "egg": "Huevo",
+        "beans": "Frijoles",
+        "shrimp": "Camarón",
+        "milk": "Leche",
+        "cheese": "Queso",
+        "yogurt": "Yogur",
+        "reset": "Reiniciar",
+        "play_again": "Jugar de Nuevo",
+        "complete_title": "🎉 ¡Plato Completo!",
+        "complete_desc": "Has construido una comida perfectamente equilibrada. ¡Excelentes elecciones nutritivas!",
+        "correct": "¡Correcto! ¡Buen trabajo! 🌟",
+        "wrong_section": "¡Intente de nuevo! Ese alimento va en otra sección.",
+        "half_plate": "50%",
+        "quarter_plate": "25%",
+        "streak": "Racha",
+        "points": "Puntos",
+        "all_placed": "¡Todos los elementos colocados! Elija otra categoría."
+    },
+    "timeline": {
+        "title": "Cronograma de Preparación",
+        "progress": "Progreso",
+        "steps": [
+            {
+                "id": "1",
+                "day": "7 Días Antes",
+                "title": "Preparaciones Iniciales",
+                "description": "Obtenga autorización cardíaca de su cardiólogo si es necesario. Organice transporte a casa desde el procedimiento. Recoja su preparación intestinal y Dulcolax de la farmacia.",
+                "icon": "heart",
+                "color": "#e11d48",
+                "bgColor": "#fff1f2"
+            },
+            {
+                "id": "2",
+                "day": "3 Días Antes",
+                "title": "Cambios en la Dieta",
+                "description": "Comience una dieta baja en residuos. Evite semillas, nueces, vegetales crudos y alimentos altos en fibra. Suspenda los medicamentos inhibidores SGLT-2 si aplica.",
+                "icon": "salad",
+                "color": "#d97706",
+                "bgColor": "#fffbeb"
+            },
+            {
+                "id": "3",
+                "day": "1 Día Antes",
+                "title": "Líquidos Claros y Preparación",
+                "description": "Cambie a líquidos claros solamente. Tome Dulcolax a las 2:00 PM. Comience su preparación intestinal a las 6:00 PM. Permanezca cerca de un baño.",
+                "icon": "droplet",
+                "color": "#2563eb",
+                "bgColor": "#eff6ff"
+            },
+            {
+                "id": "4",
+                "day": "Día del Procedimiento",
+                "title": "Pasos Finales",
+                "description": "Termine la preparación restante 4 horas antes del procedimiento. Deje de tomar todos los líquidos 4 horas antes. Llegue 90 minutos temprano. Traiga a su conductor y tarjeta de seguro.",
+                "icon": "stethoscope",
+                "color": "#059669",
+                "bgColor": "#ecfdf5"
+            }
+        ]
+    }
+}

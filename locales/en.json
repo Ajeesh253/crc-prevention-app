@@ -1,0 +1,525 @@
+{
+    "common": {
+        "title": "Rural & Urban Network For Cancer Prevention",
+        "subtitle": "Taking steps together for a healthier future.",
+        "welcome": "Welcome",
+        "welcome_message": "Your guide to colorectal cancer prevention and screening preparation.",
+        "search_placeholder": "Search medications...",
+        "learn_more": "Learn More",
+        "get_started": "Get Started",
+        "back": "Back",
+        "next": "Next",
+        "close": "Close",
+        "no_results": "No results found",
+        "journey_title": "Start Your Prevention Journey",
+        "journey_message": "Explore tools, tips, and resources designed to help you stay healthy and prepared."
+    },
+    "tabs": {
+        "home": "Home",
+        "prevention": "Prevention",
+        "healthy": "Healthy",
+        "screening": "Screening",
+        "resources": "Resources"
+    },
+    "home": {
+        "prevention_card": "What is Prevention?",
+        "prevention_desc": "Learn about risk & protective factors",
+        "screening_card": "Screening Prep",
+        "screening_desc": "Colonoscopy preparation guide",
+        "healthy_card": "Healthy Living",
+        "healthy_desc": "Diet tips & plate method",
+        "resources_card": "Resources",
+        "resources_desc": "FAQs, checklists & contacts"
+    },
+    "prevention": {
+        "title": "Prevention & Risk Factors",
+        "risk_tab": "Risk Factors",
+        "protective_tab": "Protective Factors",
+        "modifiable": "Modifiable Risk Factors",
+        "non_modifiable": "Non-Modifiable Risk Factors",
+        "established": "Established Protective Factors",
+        "risk_factors": {
+            "alcohol": {
+                "title": "Alcohol Consumption",
+                "description": "Heavy alcohol use increases colorectal cancer risk. Moderate to heavy drinking (3+ drinks/day) is linked to higher risk."
+            },
+            "smoking": {
+                "title": "Cigarette Smoking",
+                "description": "Long-term cigarette smoking is linked to an increased risk of colorectal cancer. Quitting reduces your risk over time."
+            },
+            "obesity": {
+                "title": "Obesity & Inactivity",
+                "description": "Being overweight or obese increases the risk of developing and dying from colorectal cancer, especially in men."
+            },
+            "age": {
+                "title": "Age (45+)",
+                "description": "Risk increases significantly after age 45. Most colorectal cancers are diagnosed in people 50 and older."
+            },
+            "race": {
+                "title": "Race & Ethnicity",
+                "description": "African Americans have the highest colorectal cancer incidence and mortality rates. Disparities exist across racial groups."
+            },
+            "history": {
+                "title": "Personal & Family History",
+                "description": "Having a personal or family history of colorectal cancer or polyps increases your risk. Genetic conditions like Lynch syndrome also raise risk."
+            }
+        },
+        "protective_factors": {
+            "screening": {
+                "title": "Regular Screening",
+                "description": "Getting screened regularly starting at age 45 can detect cancer early or even prevent it by removing polyps before they become cancerous."
+            },
+            "activity": {
+                "title": "Physical Activity",
+                "description": "Regular physical activity (at least 30 minutes a day) reduces colorectal cancer risk. Both moderate and vigorous exercise are beneficial."
+            },
+            "diet": {
+                "title": "Healthy Diet",
+                "description": "A diet rich in fruits, vegetables, and whole grains while low in red and processed meat can help reduce colorectal cancer risk."
+            }
+        }
+    },
+    "medications": {
+        "title": "Medications to Hold",
+        "subtitle": "Review medications that may need to be stopped before your colonoscopy.",
+        "evidence_title": "Evidence Alert",
+        "evidence_description": "Always verify with your doctor before stopping any medication. These are general guidelines based on current medical evidence.",
+        "hold_label": "Hold:",
+        "sections": [
+            {
+                "title": "Antiplatelet (Blood thinners)",
+                "category": "blood_thinner",
+                "data": [
+                    {
+                        "name": "Aspirin (81mg)",
+                        "instruction": "No need to stop"
+                    },
+                    {
+                        "name": "Clopidogrel (Plavix)",
+                        "instruction": "Hold 7 days before"
+                    },
+                    {
+                        "name": "Ticagrelor (Brilinta)",
+                        "instruction": "Hold 5 days before"
+                    },
+                    {
+                        "name": "Prasugrel (Effient)",
+                        "instruction": "Hold 7 days before"
+                    }
+                ]
+            },
+            {
+                "title": "Anticoagulants (Blood thinners)",
+                "category": "blood_thinner",
+                "data": [
+                    {
+                        "name": "Warfarin (Coumadin)",
+                        "instruction": "Hold 5 days before"
+                    },
+                    {
+                        "name": "Apixaban (Eliquis)",
+                        "instruction": "Hold 2 days before"
+                    },
+                    {
+                        "name": "Rivaroxaban (Xarelto)",
+                        "instruction": "Hold 2 days before"
+                    },
+                    {
+                        "name": "Dabigatran (Pradaxa)",
+                        "instruction": "Hold 2 days before"
+                    },
+                    {
+                        "name": "Edoxaban (Savaysa)",
+                        "instruction": "Hold 2 days before"
+                    }
+                ]
+            },
+            {
+                "title": "GLP-1 Weight Loss Medications",
+                "category": "weight_loss",
+                "data": [
+                    {
+                        "name": "Semaglutide (Ozempic)",
+                        "instruction": "Hold 7 days before"
+                    },
+                    {
+                        "name": "Semaglutide (Wegovy)",
+                        "instruction": "Hold 7 days before"
+                    },
+                    {
+                        "name": "Tirzepatide (Mounjaro)",
+                        "instruction": "Hold 7 days before"
+                    },
+                    {
+                        "name": "Tirzepatide (Zepbound)",
+                        "instruction": "Hold 7 days before"
+                    },
+                    {
+                        "name": "Liraglutide (Saxenda)",
+                        "instruction": "Hold 7 days before"
+                    },
+                    {
+                        "name": "Dulaglutide (Trulicity)",
+                        "instruction": "Hold 7 days before"
+                    }
+                ]
+            },
+            {
+                "title": "SGLT-2 Inhibitors (Diabetes)",
+                "category": "diabetes",
+                "data": [
+                    {
+                        "name": "Empagliflozin (Jardiance)",
+                        "instruction": "Hold 3 days before"
+                    },
+                    {
+                        "name": "Dapagliflozin (Farxiga)",
+                        "instruction": "Hold 3 days before"
+                    }
+                ]
+            },
+            {
+                "title": "Supplements",
+                "category": "supplement",
+                "data": [
+                    {
+                        "name": "Iron Supplements",
+                        "instruction": "Hold 7 days before"
+                    },
+                    {
+                        "name": "Fish Oil / Omega-3",
+                        "instruction": "Hold 7 days before"
+                    }
+                ]
+            }
+        ]
+    },
+    "diet": {
+        "prep_title": "Diet Preparation",
+        "healthy_title": "Healthy Eating",
+        "low_residue_title": "Low Residue Diet",
+        "low_residue_desc": "Starting 3 days before your procedure, follow a low residue diet. Avoid high-fiber foods, seeds, nuts, and raw vegetables.",
+        "allowed_title": "Clear Liquids (Allowed)",
+        "allowed_items": [
+            "Water",
+            "Clear broth (chicken, beef, vegetable)",
+            "Apple juice (no pulp)",
+            "White grape juice",
+            "Ginger ale / Sprite",
+            "Plain Jell-O (no red or purple)",
+            "Popsicles (no red or purple)",
+            "Black coffee or tea (no cream)",
+            "Sports drinks (no red or purple)"
+        ],
+        "restricted_title": "Restricted Foods",
+        "restricted_items": [
+            "Solid foods of any kind",
+            "Milk and dairy products",
+            "Red or purple colored drinks",
+            "Alcohol",
+            "Smoothies or shakes"
+        ],
+        "info_title": "Important Reminder",
+        "info_description": "Avoid anything RED or PURPLE in color — this includes drinks, Jell-O, and popsicles. These can be mistaken for blood during your procedure.",
+        "healthy_plate_title": "The Healthy Plate Method",
+        "healthy_plate_desc": "Fill half your plate with vegetables, one quarter with whole grains, and one quarter with lean protein.",
+        "sarah_title": "Sarah's Story",
+        "sarah_description": "After learning about the plate method, Sarah started making small changes to her meals. Within months, she felt more energized and her doctor noticed improvements in her health markers.",
+        "why_plate_title": "Why the Plate Method?",
+        "why_plate_desc": "The plate method is a simple, visual way to create balanced meals without counting calories. It helps ensure you get the right proportions of nutrients for cancer prevention."
+    },
+    "bowel_prep": {
+        "title": "Bowel Preparation",
+        "subtitle": "Select your prescribed prep solution below for specific instructions.",
+        "select_prep": "Select Your Prep",
+        "types": {
+            "golytely": {
+                "name": "GoLYTELY",
+                "description": "Polyethylene glycol electrolyte solution. Mix the powder with water as directed.",
+                "steps": [
+                    "At 6:00 PM the evening before: begin drinking the GoLYTELY solution",
+                    "Drink one 8-oz glass every 10 minutes until half the container is consumed",
+                    "Refrigerate the remaining solution",
+                    "At 4:00 AM the morning of: drink the remaining solution",
+                    "Continue drinking until the solution is gone or your stools are clear"
+                ]
+            },
+            "sutab": {
+                "name": "SuTab",
+                "description": "Tablet-based preparation. Take with water as directed.",
+                "steps": [
+                    "Evening before (starting at 6 PM): Take 12 tablets with 16 oz of water",
+                    "Over the next hour, drink 32 oz of water",
+                    "Morning of procedure (starting 4 hours before): Take 12 more tablets with 16 oz of water",
+                    "Over the next hour, drink 16 oz of water"
+                ]
+            },
+            "suprep": {
+                "name": "SUPREP",
+                "description": "Liquid suspension bowel prep kit. Take in two doses.",
+                "steps": [
+                    "Evening before (6 PM): Pour one bottle into mixing container, fill to 16 oz with water",
+                    "Drink all the solution, then drink two more 16-oz cups of water over the next hour",
+                    "Morning of (4 hours before procedure): Repeat with second bottle",
+                    "Drink all the solution, then drink two more 16-oz cups of water over the next hour"
+                ]
+            },
+            "clenpiq": {
+                "name": "Clenpiq",
+                "description": "Ready-to-drink sodium picosulfate solution.",
+                "steps": [
+                    "Evening before (6 PM): Drink one bottle of Clenpiq",
+                    "Then drink five 8-oz cups of clear liquid over the next 5 hours",
+                    "Morning of (4 hours before): Drink second bottle of Clenpiq",
+                    "Then drink three 8-oz cups of clear liquid over the next 2 hours"
+                ]
+            },
+            "plenvu": {
+                "name": "PLENVU",
+                "description": "Low-volume PEG-based bowel prep in two doses.",
+                "steps": [
+                    "Evening before (6 PM): Dissolve Dose 1 in 16 oz of water, drink within 30 minutes",
+                    "Then drink 16 oz of clear liquid within the next 30 minutes",
+                    "Morning of (4 hours before): Dissolve Dose 2 in 16 oz of water, drink within 30 minutes",
+                    "Then drink 16 oz of clear liquid within the next 30 minutes"
+                ]
+            }
+        }
+    },
+    "fit_test": {
+        "title": "FIT Test Instructions",
+        "subtitle": "Fecal Immunochemical Test — a simple at-home screening test.",
+        "steps": [
+            {
+                "step": 1,
+                "title": "Collect the Kit",
+                "description": "Pick up your FIT test kit from your healthcare provider or clinic."
+            },
+            {
+                "step": 2,
+                "title": "Read Instructions",
+                "description": "Carefully read all instructions included in the kit before starting."
+            },
+            {
+                "step": 3,
+                "title": "Prepare for Collection",
+                "description": "Place the collection paper or device in the toilet as directed."
+            },
+            {
+                "step": 4,
+                "title": "Collect the Sample",
+                "description": "Use the provided brush or probe to collect a small stool sample."
+            },
+            {
+                "step": 5,
+                "title": "Apply to Card",
+                "description": "Apply the sample to the test card in the designated area."
+            },
+            {
+                "step": 6,
+                "title": "Seal & Label",
+                "description": "Close the test card and write your name, date of birth, and collection date."
+            },
+            {
+                "step": 7,
+                "title": "Store Properly",
+                "description": "Place the completed test card in the provided envelope. Do not refrigerate."
+            },
+            {
+                "step": 8,
+                "title": "Return Promptly",
+                "description": "Return the test to your clinic or mail it within 24 hours of collection."
+            }
+        ]
+    },
+    "after_test": {
+        "title": "After Your Procedure",
+        "subtitle": "What to expect after your colonoscopy.",
+        "recovery_title": "Recovery Tips",
+        "recovery_items": [
+            "Rest for the remainder of the day",
+            "Have someone drive you home — do not drive for 24 hours",
+            "You may feel bloated or gassy — this is normal",
+            "Start with light, easy-to-digest foods",
+            "Drink plenty of fluids to stay hydrated",
+            "Resume normal diet the next day unless instructed otherwise",
+            "Avoid alcohol for 24 hours"
+        ],
+        "warning_title": "Warning Signs — Call Your Doctor If:",
+        "warning_items": [
+            "Severe abdominal pain that does not improve",
+            "Heavy rectal bleeding or large blood clots",
+            "Fever above 100.4°F (38°C)",
+            "Persistent nausea or vomiting",
+            "Dizziness or fainting",
+            "Signs of infection at any biopsy site"
+        ],
+        "normal_title": "What's Normal",
+        "normal_items": [
+            "Mild bloating and gas for a few hours",
+            "Small amount of blood with first bowel movement",
+            "Feeling drowsy from sedation",
+            "Mild cramping"
+        ]
+    },
+    "resources": {
+        "title": "Resources & Support",
+        "faq_title": "Frequently Asked Questions",
+        "checklist_title": "Preparation Checklist",
+        "contact_title": "Contact Information",
+        "faqs": [
+            {
+                "question": "What is a colonoscopy?",
+                "answer": "A colonoscopy is a procedure that allows a doctor to examine the inside of your colon (large intestine) using a long, flexible tube with a camera. It can detect polyps, cancer, and other conditions."
+            },
+            {
+                "question": "How long does a colonoscopy take?",
+                "answer": "The procedure itself usually takes 30-60 minutes. However, plan for about 2-3 hours total, including preparation and recovery from sedation."
+            },
+            {
+                "question": "Is the procedure painful?",
+                "answer": "Most patients receive sedation and feel little to no pain during the procedure. You may feel some mild cramping or bloating afterward."
+            },
+            {
+                "question": "When should I start screening?",
+                "answer": "The American Cancer Society recommends regular screening starting at age 45 for people at average risk. If you have risk factors, your doctor may recommend starting earlier."
+            },
+            {
+                "question": "How often should I get screened?",
+                "answer": "If your colonoscopy is normal, you typically need one every 10 years. If polyps are found, your doctor may recommend screening sooner (3-5 years)."
+            },
+            {
+                "question": "What is a FIT test?",
+                "answer": "A FIT (Fecal Immunochemical Test) is a simple at-home screening test that checks for hidden blood in your stool. It should be done annually if you're not getting a colonoscopy."
+            }
+        ],
+        "checklist": {
+            "seven_days": {
+                "title": "7 Days Before",
+                "items": [
+                    "Fax heart clearance to your doctor",
+                    "Arrange a ride home from the procedure",
+                    "Pick up your prep solution and Dulcolax from the pharmacy"
+                ]
+            },
+            "three_days": {
+                "title": "3 Days Before",
+                "items": [
+                    "Start your low residue diet",
+                    "Stop SGLT-2 inhibitor medications (if applicable)"
+                ]
+            },
+            "one_day": {
+                "title": "1 Day Before",
+                "items": [
+                    "Switch to clear liquid diet only",
+                    "Take Dulcolax at 2:00 PM",
+                    "Begin bowel prep at 6:00 PM"
+                ]
+            },
+            "procedure_day": {
+                "title": "Procedure Day",
+                "items": [
+                    "Finish remaining prep (4 hours before procedure)",
+                    "Stop all liquids 4 hours before procedure",
+                    "Arrive 90 minutes before your scheduled time"
+                ]
+            }
+        },
+        "contact": {
+            "name": "Rural & Urban Network For Cancer Prevention",
+            "phone": "(555) 123-4567",
+            "email": "info@cancerprevention.org",
+            "website": "www.cancerprevention.org",
+            "address": "123 Health Center Drive, Suite 100"
+        }
+    },
+    "plate_game": {
+        "title": "Build a Healthy Plate",
+        "instructions": "Drag each food to the correct section of the plate!",
+        "vegetables": "Vegetables",
+        "fruits": "Fruits",
+        "grains": "Grains",
+        "protein": "Protein",
+        "dairy": "Dairy",
+        "broccoli": "Broccoli",
+        "carrots": "Carrots",
+        "spinach": "Spinach",
+        "corn": "Corn",
+        "tomato": "Tomato",
+        "pepper": "Bell Pepper",
+        "apple": "Apple",
+        "banana": "Banana",
+        "grapes": "Grapes",
+        "orange": "Orange",
+        "strawberry": "Strawberry",
+        "blueberry": "Blueberry",
+        "rice": "Rice",
+        "bread": "Bread",
+        "pasta": "Pasta",
+        "oatmeal": "Oatmeal",
+        "tortilla": "Tortilla",
+        "chicken": "Chicken",
+        "fish": "Fish",
+        "tofu": "Tofu",
+        "egg": "Egg",
+        "beans": "Beans",
+        "shrimp": "Shrimp",
+        "milk": "Milk",
+        "cheese": "Cheese",
+        "yogurt": "Yogurt",
+        "reset": "Reset",
+        "play_again": "Play Again",
+        "complete_title": "🎉 Plate Complete!",
+        "complete_desc": "You've built a perfectly balanced meal. Great nutrition choices!",
+        "correct": "Correct! Great job! 🌟",
+        "wrong_section": "Try again! That food goes in a different section.",
+        "half_plate": "50%",
+        "quarter_plate": "25%",
+        "streak": "Streak",
+        "points": "Points",
+        "all_placed": "All items placed! Pick another category."
+    },
+    "timeline": {
+        "title": "Preparation Timeline",
+        "progress": "Progress",
+        "steps": [
+            {
+                "id": "1",
+                "day": "7 Days Before",
+                "title": "Initial Preparations",
+                "description": "Get heart clearance from your cardiologist if needed. Arrange a ride home from the procedure. Pick up your bowel prep and Dulcolax from the pharmacy.",
+                "icon": "heart",
+                "color": "#e11d48",
+                "bgColor": "#fff1f2"
+            },
+            {
+                "id": "2",
+                "day": "3 Days Before",
+                "title": "Diet Changes Begin",
+                "description": "Start a low residue diet. Avoid seeds, nuts, raw vegetables, and high-fiber foods. Stop SGLT-2 inhibitor medications if applicable.",
+                "icon": "salad",
+                "color": "#d97706",
+                "bgColor": "#fffbeb"
+            },
+            {
+                "id": "3",
+                "day": "1 Day Before",
+                "title": "Clear Liquids & Prep",
+                "description": "Switch to clear liquids only. Take Dulcolax at 2:00 PM. Begin your bowel prep at 6:00 PM. Stay near a bathroom.",
+                "icon": "droplet",
+                "color": "#2563eb",
+                "bgColor": "#eff6ff"
+            },
+            {
+                "id": "4",
+                "day": "Procedure Day",
+                "title": "Final Steps",
+                "description": "Finish remaining prep 4 hours before procedure. Stop all liquids 4 hours before. Arrive 90 minutes early. Bring your driver and insurance card.",
+                "icon": "stethoscope",
+                "color": "#059669",
+                "bgColor": "#ecfdf5"
+            }
+        ]
+    }
+}
